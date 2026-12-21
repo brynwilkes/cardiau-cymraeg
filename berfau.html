@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="cy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cardiau Cymraeg</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<a href="index.html" class="back">🏠 Hafan</a>
+
+  <h1><a href="index.html"><img src="logo.png" width="48" height="48"></a> Cardiau Cymraeg</h1>
+
+
+  <button id="next">🔄 Nesaf</button>
+
+  <div id="modes">
+    <button data-mode="all" class="active">👀 Popeth</button>
+    <button data-mode="welsh">Cymraeg</button>
+    <button data-mode="english">🇬🇧 Saesneg</button>
+  </div>
+
+  <p id="context"></p>
+  <div id="cards"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+  <script src="berfau.js"></script>
+</body>
+</html>

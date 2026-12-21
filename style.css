@@ -1,0 +1,156 @@
+body {
+  font-family: Tahoma, sans-serif;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1rem;
+  background-color: rgb(36, 36, 36);
+  color: whitesmoke
+}
+
+.card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.card p {
+  margin: 0.25rem 0;
+}
+
+.math {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: #666;
+}
+
+.gair {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.lluosog {
+  font-size: 1.25rem;
+  font-style: italic;
+}
+
+button {
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #f5f5f5;
+  cursor: pointer;
+}
+
+#modes {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+#modes button {
+  margin-bottom: 0;
+}
+
+#modes button.active {
+  background: #3a7d44;
+  border-color: #3a7d44;
+  color: white;
+}
+
+/* Welsh only: hide the English */
+.mode-welsh .saesneg {
+  display: none;
+}
+
+/* English only: hide the Welsh word, plural and gender */
+.mode-english .gair,
+.mode-english .lluosog,
+.mode-english .rhyw {
+  display: none;
+}
+
+/* Colours by word type */
+.type-berf {
+  background: #E6E6E8;
+  color: #101111;
+  border-color: #101111;
+}
+
+.type-ansoddair {
+  background: #E9F5E7;
+  color: #59C066;
+  border-color: #59C066;
+}
+
+.type-arall {
+  background: #E9E5EF;
+  color: #694787;
+  border-color: #694787;
+}
+
+/* Nouns: colour depends on gender */
+.type-enw.gender-gwr {
+  background: #E0F4FD;
+  color: #23B9F1;
+  border-color: #23B9F1;
+}
+
+.type-enw.gender-ben {
+ background: #FEE8DC;
+  color: #F03B2F;
+  border-color: #F03B2F;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  color: #c4c4c4;
+  text-decoration: none;
+}
+
+#menu {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.menu-item {
+  display: block;
+  padding: 1.25rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #f5f5f5;
+  color: rgb(36, 36, 36);
+  text-decoration: none;
+}
+
+.menu-item:hover {
+  background: #e8e8e8;
+}
+
+.menu-title {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.menu-desc {
+  display: block;
+  margin-top: 0.25rem;
+  color: #666;
+}
+
+#context {
+  font-weight: bold;
+  margin: 0 0 0.75rem;
+}
+
+.type-cadarnhaol { background: #E6E6E8; border-color: #101111; color: #101111 }
+.type-negyddol   { background: #E9E5EF; border-color: #694787; color: #694787 }
+.type-cwestiwn   { background: #E0F4FD; border-color: #23B9F1; color: #23B9F1 }
+.type-ie         { background: #E9F5E7; border-color: #59C066; color: #59C066 }
+.type-na         { background: #FEE8DC; border-color: #F03B2F; color: #F03B2F }

@@ -1,0 +1,349 @@
+﻿berf,amser,person,positive,cadarnhaol,negative,negyddol,question,cwestiwn,yes,ie,no,na,
+Bod,Presennol,Fi,I am,Dw i,I am not,Dw i ddim,Am I?,Ydw i?,Yes,Ydw,No,Nac ydw,Bod
+Bod,Presennol,Ti,You (ti) are,Rwyt ti,You (ti) are not,Dwyt ti ddim,Are you (ti)?,Wyt ti?,Yes,Wyt,No,Nac wyt,Bod
+Bod,Presennol,Chi,You (chi) are,Dych chi,You (chi) are not,Dych chi ddim,Are you (chi)?,Dych chi?,Yes,Ydych,No,Nac ydych,Bod
+Bod,Presennol,Fe,He is,Mae e,He is not,Dyw e ddim,Is he?,Ydy e?,Yes,Ydy,No,Nac ydy,Bod
+Bod,Presennol,Hi,She is,Mae hi,She is not,Dyw hi ddim,Is she?,Ydy hi?,Yes,Ydy,No,Nac ydy,Bod
+Bod,Presennol,Ni,We are,'Dyn ni,We are not,'Dyn ni ddim,Are we?,Ydyn ni?,Yes,Ydyn,No,Nac ydyn,Bod
+Bod,Presennol,Nhw,They are,Maen nhw,They are not,'Dyn nhw ddim,Are they?,Ydyn nhw?,Yes,Ydyn,No,Nac ydyn,Bod
+Bod,Amherffaith,Fi,I was,Ro'n i,I was not,Do'n i ddim,Was I?,O'n i?,Yes,O'n,No,Nac o'n,Bod
+Bod,Amherffaith,Ti,You (ti) were,Ro't ti,You (ti) were not,Do't ti ddim,Were you (ti)?,O't ti?,Yes,O't,No,Nac o't,Bod
+Bod,Amherffaith,Chi,You (chi) were,Ro'ch chi,You (chi) were not,Do'ch chi ddim,Were you (chi)?,O'ch chi?,Yes,O'ch,No,Nac o'ch,Bod
+Bod,Amherffaith,Fe,He was,Roedd e,He was not,Doedd e ddim,Was he?,Oedd e?,Yes,Oedd,No,Nac oedd,Bod
+Bod,Amherffaith,Hi,She was,Roedd hi,She was not,Doedd hi ddim,Was she?,Oedd hi?,Yes,Oedd,No,Nac oedd,Bod
+Bod,Amherffaith,Ni,We were,Ro'n ni,We were not,Do'n ni ddim,Were we?,O'n ni?,Yes,O'n,No,Nac o'n,Bod
+Bod,Amherffaith,Nhw,They were,Ro'n nhw,They were not,Do'n nhw ddim,Were they?,O'n nhw?,Yes,O'n,No,Nac o'n,Bod
+Bod,Perffaith,Fi,I have done,Dw i wedi bod,I have not done,Dw i ddim wedi bod,Have I?,Ydw i wedi bod?,Yes,Ydw,No,Nac ydw,Bod
+Bod,Perffaith,Ti,You (ti) have done,Rwyt ti wedi bod,You (ti) have not done,Dwyt ti ddim wedi bod,Have you (ti)?,Wyt ti wedi bod?,Yes,Wyt,No,Nac wyt,Bod
+Bod,Perffaith,Chi,You (chi) have done,Dych chi wedi bod,You (chi) have not done,Dych chi ddim wedi bod,Have you (chi)?,Dych chi wedi bod?,Yes,Ydych,No,Nac ydych,Bod
+Bod,Perffaith,Fe,He has done,Mae e wedi bod,He has not done,Dyw e ddim wedi bod,Has he?,Ydy e wedi bod?,Yes,Ydy,No,Nac ydy,Bod
+Bod,Perffaith,Hi,She has done,Mae hi wedi bod,She has not done,Dyw hi ddim wedi bod,Has she?,Ydy hi wedi bod?,Yes,Ydy,No,Nac ydy,Bod
+Bod,Perffaith,Ni,We have done,'Dyn ni wedi bod,We have not done,'Dyn ni ddim wedi bod,Have we?,Ydyn ni wedi bod?,Yes,Ydyn,No,Nac ydyn,Bod
+Bod,Perffaith,Nhw,They have done,Maen nhw wedi bod,They have not done,'Dyn nhw ddim wedi bod,Have they?,Ydyn nhw wedi bod?,Yes,Ydyn,No,Nac ydyn,Bod
+Bod,Gorffennol,Fi,I was,Ro'n i,I was not,Do'n i ddim,Was I?,O'n i?,Yes,O'n,No,Nac o'n,Bod
+Bod,Gorffennol,Ti,You (ti) were,Ro't ti,You (ti) were not,Do't ti ddim,Were (ti) you?,O't ti?,Yes,O't,No,Nac o't,Bod
+Bod,Gorffennol,Chi,You (chi) were,Ro'ch chi,You (chi) were not,Do'ch chi ddim,Were (chi) you?,O'ch chi?,Yes,O'ch,No,Nac o'ch,Bod
+Bod,Gorffennol,Fe,He was,Roedd e,He was not,Doedd e ddim,Was he?,Oedd e?,Yes,Oedd,No,Nac oedd,Bod
+Bod,Gorffennol,Hi,She was,Roedd hi,She was not,Doedd hi ddim,Was she?,Oedd hi?,Yes,Oedd,No,Nac oedd,Bod
+Bod,Gorffennol,Ni,We were,Ro'n ni,We were not,Do'n ni ddim,Were we?,O'n ni?,Yes,O'n,No,Nac o'n,Bod
+Bod,Gorffennol,Nhw,They were,Ro'n nhw,They were not,Do'n nhw ddim,Were they?,O'n nhw?,Yes,O'n,No,Nac o'n,Bod
+Bod,Dyfodol,Fi,I will,Bydda i,I will not,Fydda i ddim,Will I?,Fydda i?,Yes,Bydda,No,Na fydda,Bod
+Bod,Dyfodol,Ti,You (ti) will,Byddi di,You (ti) will not,Fyddi di ddim,Will you (ti)?,Fyddi di?,Yes,Byddi,No,Na fyddi,Bod
+Bod,Dyfodol,Chi,You (chi) will,Byddwch chi,You (chi) will not,Fyddwch chi ddim,Will you (chi)?,Fyddwch chi?,Yes,Byddwch,No,Na fyddwch,Bod
+Bod,Dyfodol,Fe,He will,Bydd e,He will not,Fydd e ddim,Will he?,Fydd e?,Yes,Bydd,No,Na fydd,Bod
+Bod,Dyfodol,Hi,She will,Bydd hi,She will not,Fydd hi ddim,Will she?,Fydd hi?,Yes,Bydd,No,Na fydd,Bod
+Bod,Dyfodol,Ni,We will,Byddwn ni,We will not,Fyddwn ni ddim,Will we?,Fyddwn ni?,Yes,Byddwn,No,Na fyddwn,Bod
+Bod,Dyfodol,Nhw,They will,Byddan nhw,They will not,Fyddan nhw ddim,Will they?,Fyddan nhw?,Yes,Byddan,No,Na fyddan,Bod
+Bod,Amodol,Fi,I would,Baswn i,I would not,Faswn i ddim,Would I?,Faswn i?,Yes,Baswn,No,Na faswn,Bod
+Bod,Amodol,Ti,You (ti) would,Baset ti,You (ti) would not,Faset ti ddim,Would you (ti)?,Faset ti?,Yes,Baset,No,Na faset,Bod
+Bod,Amodol,Chi,You (chi) would,Basech chi,You (chi) would not,Fasech chi ddim,Would you (chi)?,Fasech chi?,Yes,Basech,No,Na fasech,Bod
+Bod,Amodol,Fe,He would,Basai e,He would not,Fasai e ddim,Would he?,Fasai e?,Yes,Basai,No,Na fasai,Bod
+Bod,Amodol,Hi,She would,Basai hi,She would not,Fasai hi ddim,Would she?,Fasai hi?,Yes,Basai,No,Na fasai,Bod
+Bod,Amodol,Ni,We would,Basen ni,We would not,Fasen ni ddim,Would we?,Fasen ni?,Yes,Basen,No,Na fasen,Bod
+Bod,Amodol,Nhw,They would,Basen nhw,They would not,Fasen nhw ddim,Would they?,Fasen nhw?,Yes,Basen,No,Na fasen,Bod
+Bod,Gorchmynnol,Ti,Be (ti),Bydd,,,,,Yes,,No,,Bod
+Bod,Gorchmynnol,Chi,Be (chi),Byddwch,,,,,Yes,,No,,Bod
+Cael,Presennol,Fi,I have,Dw i'n cael,I have not,Dw i ddim yn cael,Do I have?,Ydw i'n cael?,Yes,Ydw,No,Nac ydw,Cael
+Cael,Presennol,Ti,You (ti) have,Rwyt ti'n cael,You (ti) have not,Dwyt ti ddim yn cael,Do you (ti) have?,Wyt ti'n cael?,Yes,Wyt,No,Nac wyt,Cael
+Cael,Presennol,Chi,You (chi) have,Dych chi'n cael,You (chi) have not,Dych chi ddim yn cael,Do you (chi) have?,Dych chi'n cael?,Yes,Ydych,No,Nac ydych,Cael
+Cael,Presennol,Fe,He has,Mae e'n cael,He has not,Mae e ddim yn cael,Does he have?,Ydy e'n cael?,Yes,Ydy,No,Nac ydy,Cael
+Cael,Presennol,Hi,She has,Mae hi'n cael,She has not,Mae hi ddim yn cael,Does she have?,Ydy hi'n cael?,Yes,Ydy,No,Nac ydy,Cael
+Cael,Presennol,Ni,We have,'Dyn ni'n cael,We have not,'Dyn ni ddim yn cael,Do we have?,Ydyn ni'n cael?,Yes,Ydyn,No,Nac ydyn,Cael
+Cael,Presennol,Nhw,They have,Maen nhw'n cael,They have not,'Dyn nhw ddim yn cael,Do they have?,Ydyn nhw'n cael?,Yes,Ydyn,No,Nac ydyn,Cael
+Cael,Amherffaith,Fi,I was having,Ro'n i'n cael,I was not having,Do'n i ddim yn cael,Was I having?,O'n i'n cael?,Yes,Do,No,Naddo,Cael
+Cael,Amherffaith,Ti,You (ti) were having,Ro't ti'n cael,You (ti) were not having,Do't ti ddim yn cael,Were you (ti) having?,O't ti'n cael?,Yes,Do,No,Naddo,Cael
+Cael,Amherffaith,Chi,You (chi) were having,Ro'ch chi'n cael,You (chi) were not having,Do'ch chi ddim yn cael,Were you (chi) having?,O'ch chi'n cael?,Yes,Do,No,Naddo,Cael
+Cael,Amherffaith,Fe,He was having,Roedd e'n cael,He was not having,Doedd e ddim yn cael,Was he having?,Oedd e'n cael?,Yes,Do,No,Naddo,Cael
+Cael,Amherffaith,Hi,She was having,Roedd hi'n cael,She was not having,Doedd hi ddim yn cael,Was she having?,Oedd hi'n cael?,Yes,Do,No,Naddo,Cael
+Cael,Amherffaith,Ni,We were having,Ro'n ni'n cael,We were not having,Do'n ni ddim yn cael,Were we having?,O'n ni'n cael?,Yes,Do,No,Naddo,Cael
+Cael,Amherffaith,Nhw,They were having,Ro'n nhw'n cael,They were not having,Do'n nhw ddim yn cael,Were they having?,O'n nhw'n cael?,Yes,Do,No,Naddo,Cael
+Cael,Perffaith,Fi,I have had,Dw i wedi cael,I have not had,Dw i ddim wedi cael,Have I had?,Ydw i wedi cael?,Yes,Ydw,No,Nac ydw,Cael
+Cael,Perffaith,Ti,You (ti) have had,Rwyt ti wedi cael,You (ti) have not had,Dwyt ti ddim wedi cael,Have you (ti) had?,Wyt ti wedi cael?,Yes,Wyt,No,Nac wyt,Cael
+Cael,Perffaith,Chi,You (chi) have had,Dych chi wedi cael,You (chi) have not had,Dych chi ddim wedi cael,Have you (chi) had?,Dych chi wedi cael?,Yes,Ydych,No,Nac ydych,Cael
+Cael,Perffaith,Fe,He has had,Mae e wedi cael,He has not had,Dyw e ddim wedi cael,Has he had?,Ydy e wedi cael?,Yes,Ydy,No,Nac ydy,Cael
+Cael,Perffaith,Hi,She has had,Mae hi wedi cael,She has not had,Dyw hi ddim wedi cael,Has she had?,Ydy hi wedi cael?,Yes,Ydy,No,Nac ydy,Cael
+Cael,Perffaith,Ni,We have had,'Dyn ni wedi cael,We have not had,'Dyn ni ddim wedi cael,Have we had?,Ydyn ni wedi cael?,Yes,Ydyn,No,Nac ydyn,Cael
+Cael,Perffaith,Nhw,They have had,Maen nhw wedi cael,They have not had,'Dyn nhw ddim wedi cael,Have they had?,Ydyn nhw wedi cael?,Yes,Ydyn,No,Nac ydyn,Cael
+Cael,Gorffennol,Fi,I had,Ces i,I had not,Ches i ddim,Did I have?,Ges i?,Yes,Ces,No,Na ches,Cael
+Cael,Gorffennol,Ti,You (ti) had,Cest ti,You (ti) had not,Chest ti ddim,Did you (ti) have?,Gest ti?,Yes,Cest,No,Na chest,Cael
+Cael,Gorffennol,Chi,You (chi) had,Cawsoch chi,You (chi) had not,Chawsoch chi ddim,Did you (chi) have?,Gawsoch chi?,Yes,Cawsoch,No,Na chawsoch,Cael
+Cael,Gorffennol,Fe,He had,Cafodd e,He had not,Chafodd e ddim,Did he have?,Gafodd e?,Yes,Cafodd,No,Na chafodd,Cael
+Cael,Gorffennol,Hi,She had,Cafodd hi,She had not,Chafodd hi ddim,Did she have?,Gafodd hi?,Yes,Cafodd,No,Na chafodd,Cael
+Cael,Gorffennol,Ni,We had,Cawson ni,We had not,Chawson ni ddim,Did we have?,Gawson ni?,Yes,Cawson,No,Na chawson,Cael
+Cael,Gorffennol,Nhw,They had,Cawson nhw,They had not,Chawson nhw ddim,Did they have?,Gawson nhw?,Yes,Cawson,No,Na chawson,Cael
+Cael,Dyfodol,Fi,I will have,Caf i,I will not have,Chaf i ddim,Will I have?,Ga i?,Yes,Caf,No,Na chaf,Cael
+Cael,Dyfodol,Ti,You (ti) will have,Cei di,You (ti) will not have,Chei di ddim,Will you (ti) have?,Gei di?,Yes,Cei,No,Na chei,Cael
+Cael,Dyfodol,Chi,You (chi) will have,Cewch chi,You (chi) will not have,Chewch chi ddim,Will you (chi) have?,Gewch chi?,Yes,Cewch,No,Na chewch,Cael
+Cael,Dyfodol,Fe,He will have,Caiff e,He will not have,Chaiff e ddim,Will he have?,Gaiff e?,Yes,Caiff,No,Na chaiff,Cael
+Cael,Dyfodol,Hi,She will have,Caiff hi,She will not have,Chaiff hi ddim,Will she have?,Gaiff hi?,Yes,Caiff,No,Na chaiff,Cael
+Cael,Dyfodol,Ni,We will have,Cawn ni,We will not have,Chawn ni ddim,Will we have?,Gawn ni?,Yes,Cawn,No,Na chawn,Cael
+Cael,Dyfodol,Nhw,They will have,Cân nhw,They will not have,Chân nhw,Will they have?,Gân nhw?,Yes,Cân,No,Na chân,Cael
+Cael,Amodol,Fi,I would have,Baswn i'n cael,I would not have,Faswn i ddim yn cael,Would I have?,Faswn i'n cael?,Yes,Baswn,No,Na faswn,Cael
+Cael,Amodol,Ti,You (ti) would have,Baset ti'n cael,You (ti) would not have,Faset ti ddim yn cael,Would you (ti)? have?,Faset ti'n cael?,Yes,Baset,No,Na faset,Cael
+Cael,Amodol,Chi,You (chi) would have,Basech chi'n cael,You (chi) would not have,Fasech chi ddim yn cael,Would you (chi) have?,Fasech chi'n cael?,Yes,Basech,No,Na fasech,Cael
+Cael,Amodol,Fe,He would have,Basai e'n cael,He would not have,Fasai e ddim yn cael,Would he have?,Fasai e'n cael?,Yes,Basai,No,Na fasai,Cael
+Cael,Amodol,Hi,She would have,Basai hi'n cael,She would not have,Fasai hi ddim yn cael,Would she have?,Fasai hi'n cael?,Yes,Basai,No,Na fasai,Cael
+Cael,Amodol,Ni,We would have,Basen ni'n cael,We would not have,Fasen ni ddim yn cael,Would we have?,Fasen ni'n cael?,Yes,Basen,No,Na fasen,Cael
+Cael,Amodol,Nhw,They would have,Basen nhw'n cael,They would not have,Fasen nhw ddim yn cael,Would they have?,Fasen nhw'n cael?,Yes,Basen,No,Na fasen,Cael
+Mynd,Presennol,Fi,I am going,Dw i'n mynd,I am not going,Dw i ddim yn mynd,Am I going?,Ydw i'n mynd?,Yes,Ydw,No,Nac ydw,Mynd
+Mynd,Presennol,Ti,You (ti) are going,Rwyt ti'n mynd,You (ti) are not going,Dwyt ti ddim yn mynd,Are you (ti) going?,Wyt ti'n mynd?,Yes,Wyt,No,Nac wyt,Mynd
+Mynd,Presennol,Chi,You (chi) are going,Dych chi'n mynd,You (chi) are not going,Dych chi ddim yn mynd,Are you (chi) going?,Dych chi'n mynd?,Yes,Ydych,No,Nac ydych,Mynd
+Mynd,Presennol,Fe,He is going,Mae e'n mynd,He is not going,Dyw e ddim yn mynd,Is he going?,Ydy e'n mynd?,Yes,Ydy,No,Nac ydy,Mynd
+Mynd,Presennol,Hi,She is going,Mae hi'n mynd,She is not going,Dyw hi ddim yn mynd,Is she going?,Ydy hi'n mynd?,Yes,Ydy,No,Nac ydy,Mynd
+Mynd,Presennol,Ni,We are going,'Dyn ni'n mynd,We are not going,'Dyn ni ddim yn mynd,Are we going?,Ydyn ni'n mynd?,Yes,Ydyn,No,Nac ydyn,Mynd
+Mynd,Presennol,Nhw,They are going,Maen nhw'n mynd,They are not going,'Dyn nhw ddim yn mynd,Are they going?,Ydyn nhw'n mynd?,Yes,Ydyn,No,Nac ydyn,Mynd
+Mynd,Amherffaith,Fi,I was going,Ro'n i'n mynd,I was not going,Do'n i ddim yn mynd,Was I going?,O'n i'n mynd?,Yes,Do,No,Naddo,Mynd
+Mynd,Amherffaith,Ti,You (ti) were going,Ro't ti'n mynd,You (ti) were not going,Do't ti ddim yn mynd,Were you (ti) going?,O't ti'n mynd?,Yes,Do,No,Naddo,Mynd
+Mynd,Amherffaith,Chi,You (chi) were going,Ro'ch chi'n mynd,You (chi) were not going,Do'ch chi ddim yn mynd,Were you (chi) going?,O'ch chi'n mynd?,Yes,Do,No,Naddo,Mynd
+Mynd,Amherffaith,Fe,He was going,Roedd e'n mynd,He was not going,Doedd e ddim yn mynd,Was he going?,Oedd e'n mynd?,Yes,Do,No,Naddo,Mynd
+Mynd,Amherffaith,Hi,She was going,Roedd hi'n mynd,She was not going,Doedd hi ddim yn mynd,Was she going?,Oedd hi'n mynd?,Yes,Do,No,Naddo,Mynd
+Mynd,Amherffaith,Ni,We were going,Ro'n ni'n mynd,We were not going,Do'n ni ddim yn mynd,Were we going?,O'n ni'n mynd?,Yes,Do,No,Naddo,Mynd
+Mynd,Amherffaith,Nhw,They were going,Ro'n nhw'n mynd,They were not going,Do'n nhw ddim yn mynd,Were they going?,O'n nhw'n mynd?,Yes,Do,No,Naddo,Mynd
+Mynd,Perffaith,Fi,I have gone,Dw i wedi mynd,I have not gone,Dw i ddim wedi mynd,Have I gone?,Ydw i wedi mynd?,Yes,Ydw,No,Nac ydw,Mynd
+Mynd,Perffaith,Ti,You (ti) have gone,Rwyt ti wedi mynd,You (ti) have not gone,Dwyt ti ddim wedi mynd,Have you (ti) gone?,Wyt ti wedi mynd?,Yes,Wyt,No,Nac wyt,Mynd
+Mynd,Perffaith,Chi,You (chi) have gone,Dych chi wedi mynd,You (chi) have not gone,Dych chi ddim wedi mynd,Have you (chi) gone?,Dych chi wedi mynd?,Yes,Ydych,No,Nac ydych,Mynd
+Mynd,Perffaith,Fe,He has gone,Mae e wedi mynd,He has not gone,Dyw e ddim wedi mynd,Has he gone?,Ydy e wedi mynd?,Yes,Ydy,No,Nac ydy,Mynd
+Mynd,Perffaith,Hi,She has gone,Mae hi wedi mynd,She has not gone,Dyw hi ddim wedi mynd,Has she gone?,Ydy hi wedi mynd?,Yes,Ydy,No,Nac ydy,Mynd
+Mynd,Perffaith,Ni,We have gone,'Dyn ni wedi mynd,We have not gone,'Dyn ni ddim wedi mynd,Have we gone?,Ydyn ni wedi mynd?,Yes,Ydyn,No,Nac ydyn,Mynd
+Mynd,Perffaith,Nhw,They have gone,Maen nhw wedi mynd,They have not gone,'Dyn nhw ddim wedi mynd,Have they gone?,Ydyn nhw wedi mynd?,Yes,Ydyn,No,Nac ydyn,Mynd
+Mynd,Gorffennol,Fi,I went,Es i,I did not go,Es i ddim,Did I go?,Es i?,Yes,Es,No,Nac es,Mynd
+Mynd,Gorffennol,Ti,You (ti) went,Est ti,You (ti) did not go,Est ti ddim,Did you (ti) not go?,Est ti?,Yes,Est,No,Nac est,Mynd
+Mynd,Gorffennol,Chi,You (chi) went,Aethoch chi,You (chi) did not go,Aethoch chi ddim,Did you (chi) not go?,Aethoch chi?,Yes,Aethoch,No,Nac aethoch,Mynd
+Mynd,Gorffennol,Fe,He went,Aeth e,He did not go,Aeth e ddim,Did he go?,Aeth e?,Yes,Aeth,No,Nac aeth,Mynd
+Mynd,Gorffennol,Hi,She went,Aeth hi,She did not go,Aeth hi ddim,Did she go?,Aeth hi?,Yes,Aeth,No,Nac aeth,Mynd
+Mynd,Gorffennol,Ni,We went,Aethon ni,We did not go,Aethon ni ddim,Did we go?,Aethon ni?,Yes,Aethon,No,Nac aethon,Mynd
+Mynd,Gorffennol,Nhw,They went,Aethon nhw,They did not go,Aethon nhw ddim,Did they go?,Aethon nhw?,Yes,Aethon,No,Nac aethon,Mynd
+Mynd,Dyfodol,Fi,I will go,Af i,I will not go,Af i ddim,Will I go?,Af i?,Yes,Af,No,Nac af,Mynd
+Mynd,Dyfodol,Ti,You (ti) will go,Ei di,You (ti) will not go,Ei di ddim,Will you (ti) go?,Ei di?,Yes,Ei,No,Nac ei,Mynd
+Mynd,Dyfodol,Chi,You (chi) will go,Ewch chi,You (chi) will not go,Ewch chi ddim,Will you (chi) go?,Ewch chi?,Yes,Ewch,No,Nac ewch,Mynd
+Mynd,Dyfodol,Fe,He will go,Aiff e,He will not go,Aiff e ddim,Will he go?,Aiff e?,Yes,Aiff,No,Nac aiff,Mynd
+Mynd,Dyfodol,Hi,She will go,Aiff hi,She will not go,Aiff hi ddim,Will she go?,Aiff hi?,Yes,Aiff,No,Nac aiff,Mynd
+Mynd,Dyfodol,Ni,We will go,Awn ni,We will not go,Awn ni ddim,Will we go?,Awn ni?,Yes,Awn,No,Nac awn,Mynd
+Mynd,Dyfodol,Nhw,They will go,Ân nhw,They will not go,Ân nhw ddim,Will they go?,Ân nhw?,Yes,Ân,No,Nac ân,Mynd
+Mynd,Amodol,Fi,I would go,Baswn i'n mynd,I would not go,Faswn i ddim yn mynd,Would I go?,Faswn i'n mynd?,Yes,Baswn,No,Na faswn,Mynd
+Mynd,Amodol,Ti,You (ti) would go,Baset ti'n mynd,You (ti) would not go,Faset ti ddim yn mynd,Would you (ti)? go?,Faset ti'n mynd?,Yes,Baset,No,Na faset,Mynd
+Mynd,Amodol,Chi,You (chi) would go,Basech chi'n mynd,You (chi) would not go,Fasech chi ddim yn mynd,Would you (chi) go?,Fasech chi'n mynd?,Yes,Basech,No,Na fasech,Mynd
+Mynd,Amodol,Fe,He would go,Basai e'n mynd,He would not go,Fasai e ddim yn mynd,Would he go?,Fasai e'n mynd?,Yes,Basai,No,Na fasai,Mynd
+Mynd,Amodol,Hi,She would go,Basai hi'n mynd,She would not go,Fasai hi ddim yn mynd,Would she go?,Fasai hi'n mynd?,Yes,Basai,No,Na fasai,Mynd
+Mynd,Amodol,Ni,We would go,Basen ni'n mynd,We would not go,Fasen ni ddim yn mynd,Would we go?,Fasen ni'n mynd?,Yes,Basen,No,Na fasen,Mynd
+Mynd,Amodol,Nhw,They would go,Basen nhw'n mynd,They would not go,Fasen nhw ddim yn mynd,Would they go?,Fasen nhw'n mynd?,Yes,Basen,No,Na fasen,Mynd
+Mynd,Gorchmynnol,Ti,Go (ti),Cer,,,,,Yes,,No,,Mynd
+Mynd,Gorchmynnol,Chi,Go (chi),Cerwch,,,,,Yes,,No,,Mynd
+Gwneud,Presennol,Fi,I am doing,Dw i'n gwneud,I am not doing,Dw i ddim yn gwneud,Am I doing?,Ydw i'n gwneud?,Yes,Ydw,No,Nac ydw,Gwneud
+Gwneud,Presennol,Ti,You (ti) are doing,Rwyt ti'n gwneud,You (ti) are not doing,Dwyt ti ddim yn gwneud,Are you (ti) doing?,Wyt ti'n gwneud?,Yes,Wyt,No,Nac wyt,Gwneud
+Gwneud,Presennol,Chi,You (chi) are doing,Dych chi'n gwneud,You (chi) are not doing,Dych chi ddim yn gwneud,Are you (chi) doing?,Dych chi'n gwneud?,Yes,Ydych,No,Nac ydych,Gwneud
+Gwneud,Presennol,Fe,He is doing,Mae e'n gwneud,He is not doing,Dyw e ddim yn gwneud,Is he doing?,Ydy e'n gwneud?,Yes,Ydy,No,Nac ydy,Gwneud
+Gwneud,Presennol,Hi,She is doing,Mae hi'n gwneud,She is not doing,Dyw hi ddim yn gwneud,Is she doing?,Ydy hi'n gwneud?,Yes,Ydy,No,Nac ydy,Gwneud
+Gwneud,Presennol,Ni,We are doing,'Dyn ni'n gwneud,We are not doing,'Dyn ni ddim yn gwneud,Are we doing?,Ydyn ni'n gwneud?,Yes,Ydyn,No,Nac ydyn,Gwneud
+Gwneud,Presennol,Nhw,They are doing,Maen nhw'n gwneud,They are not doing,'Dyn nhw ddim yn gwneud,Are they doing?,Ydyn nhw'n gwneud?,Yes,Ydyn,No,Nac ydyn,Gwneud
+Gwneud,Amherffaith,Fi,I was doing,Ro'n i'n gwneud,I was not doing,Do'n i ddim yn gwneud,Was I doing?,O'n i'n gwneud?,Yes,Do,No,Naddo,Gwneud
+Gwneud,Amherffaith,Ti,You (ti) were doing,Ro't ti'n gwneud,You (ti) were not doing,Do't ti ddim yn gwneud,Were you (ti) doing?,O't ti'n gwneud?,Yes,Do,No,Naddo,Gwneud
+Gwneud,Amherffaith,Chi,You (chi) were doing,Ro'ch chi'n gwneud,You (chi) were not doing,Do'ch chi ddim yn gwneud,Were you (chi) doing?,O'ch chi'n gwneud?,Yes,Do,No,Naddo,Gwneud
+Gwneud,Amherffaith,Fe,He was doing,Roedd e'n gwneud,He was not doing,Doedd e ddim yn gwneud,Was he doing?,Oedd e'n gwneud?,Yes,Do,No,Naddo,Gwneud
+Gwneud,Amherffaith,Hi,She was doing,Roedd hi'n gwneud,She was not doing,Doedd hi ddim yn gwneud,Was she doing?,Oedd hi'n gwneud?,Yes,Do,No,Naddo,Gwneud
+Gwneud,Amherffaith,Ni,We were doing,Ro'n ni'n gwneud,We were not doing,Do'n ni ddim yn gwneud,Were we doing?,O'n ni'n gwneud?,Yes,Do,No,Naddo,Gwneud
+Gwneud,Amherffaith,Nhw,They were doing,Ro'n nhw'n gwneud,They were not doing,Do'n nhw ddim yn gwneud,Were they doing?,O'n nhw'n gwneud?,Yes,Do,No,Naddo,Gwneud
+Gwneud,Perffaith,Fi,I have done,Dw i wedi gwneud,I have not done,Dw i ddim wedi gwneud,Have I done?,Ydw i wedi gwneud?,Yes,Ydw,No,Nac ydw,Gwneud
+Gwneud,Perffaith,Ti,You (ti) have done,Rwyt ti wedi gwneud,You (ti) have not done,Dwyt ti ddim wedi gwneud,Have you (ti) done?,Wyt ti wedi gwneud?,Yes,Wyt,No,Nac wyt,Gwneud
+Gwneud,Perffaith,Chi,You (chi) have done,Dych chi wedi gwneud,You (chi) have not done,Dych chi ddim wedi gwneud,Have you (chi) done?,Dych chi wedi gwneud?,Yes,Ydych,No,Nac ydych,Gwneud
+Gwneud,Perffaith,Fe,He has done,Mae e wedi gwneud,He has not done,Dyw e ddim wedi gwneud,Has he done?,Ydy e wedi gwneud?,Yes,Ydy,No,Nac ydy,Gwneud
+Gwneud,Perffaith,Hi,She has done,Mae hi wedi gwneud,She has not done,Dyw hi ddim wedi gwneud,Has she done?,Ydy hi wedi gwneud?,Yes,Ydy,No,Nac ydy,Gwneud
+Gwneud,Perffaith,Ni,We have done,'Dyn ni wedi gwneud,We have not done,'Dyn ni ddim wedi gwneud,Have we done?,Ydyn ni wedi gwneud?,Yes,Ydyn,No,Nac ydyn,Gwneud
+Gwneud,Perffaith,Nhw,They have done,Maen nhw wedi gwneud,They have not done,'Dyn nhw ddim wedi gwneud,Have they done?,Ydyn nhw wedi gwneud?,Yes,Ydyn,No,Nac ydyn,Gwneud
+Gwneud,Gorffennol,Fi,I did,Gwnes i,I did not,Wnes i ddim,Did I?,Wnes i?,Yes,Gwnes,No,Nac wnes,Gwneud
+Gwneud,Gorffennol,Ti,You (ti) did,Gwnest ti,You (ti) did not,Wnest ti ddim,Did you (ti)?,Wnest ti?,Yes,Gwnest,No,Nac wnest,Gwneud
+Gwneud,Gorffennol,Chi,You (chi) did,Gwnaethoch chi,You (chi) did not,Wnaethoch chi ddim,Did you (chi)?,Wnaethoch chi?,Yes,Gwnaethoch,No,Nac wnaethoch,Gwneud
+Gwneud,Gorffennol,Fe,He did,Gwnaeth e,He did not,Wnaeth e ddim,Did he?,Wnaeth e?,Yes,Gwnaeth,No,Nac wnaeth,Gwneud
+Gwneud,Gorffennol,Hi,She did,Gwnaeth hi,She did not,Wnaeth hi ddim,Did she?,Wnaeth hi?,Yes,Gwnaeth,No,Nac wnaeth,Gwneud
+Gwneud,Gorffennol,Ni,We did,Gwnaethon ni,We did not,Wnaethon ni ddim,Did we?,Wnaethon ni?,Yes,Gwnaethon,No,Nac wnaethon,Gwneud
+Gwneud,Gorffennol,Nhw,They did,Gwnaethon nhw,They did not,Wnaethon nhw ddim,Did they?,Wnaethon nhw?,Yes,Gwnaethon,No,Nac wnaethon,Gwneud
+Gwneud,Dyfodol,Fi,I will do,Gwnaf i,I will not do,Wnaf i ddim,Will I do?,Wnaf i?,Yes,Gwnaf,No,Na wnaf,Gwneud
+Gwneud,Dyfodol,Ti,You (ti) will do,Gwnei di,You (ti) will not do,Wnei di ddim,Will you (ti) do?,Wnei di?,Yes,Gwnei,No,Na wnei,Gwneud
+Gwneud,Dyfodol,Chi,You (chi) will do,Gwnech chi,You (chi) will not do,Wnech chi ddim,Will you (chi) do?,Wnech chi?,Yes,Gwnech,No,Na wnech,Gwneud
+Gwneud,Dyfodol,Fe,He will do,Gwnaiff e,He will not do,Wnaiff e ddim,Will he do?,Wnaiff e?,Yes,Gwnaiff,No,Na wnaiff,Gwneud
+Gwneud,Dyfodol,Hi,She will do,Gwnaiff hi,She will not do,Wnaiff hi ddim,Will she do?,Wnaiff hi?,Yes,Gwnaiff,No,Na wnaiff,Gwneud
+Gwneud,Dyfodol,Ni,We will do,Gwnawn ni,We will not do,Wnawn ni ddim,Will we do?,Wnawn ni?,Yes,Gwnawn,No,Na wnawn,Gwneud
+Gwneud,Dyfodol,Nhw,They will do,Gwnân nhw,They will not do,Wnân nhw ddim,Will they do?,Wnân nhw?,Yes,Gwnân,No,Na wnân,Gwneud
+Gwneud,Amodol,Fi,I would do,Baswn i'n gwneud,I would not do,Faswn i ddim yn gwneud,Would I do?,Faswn i'n gwneud?,Yes,Baswn,No,Na faswn,Gwneud
+Gwneud,Amodol,Ti,You (ti) would do,Baset ti'n gwneud,You (ti) would not do,Faset ti ddim yn gwneud,Would you (ti)? do?,Faset ti'n gwneud?,Yes,Baset,No,Na faset,Gwneud
+Gwneud,Amodol,Chi,You (chi) would do,Basech chi'n gwneud,You (chi) would not do,Fasech chi ddim yn gwneud,Would you (chi) do?,Fasech chi'n gwneud?,Yes,Basech,No,Na fasech,Gwneud
+Gwneud,Amodol,Fe,He would do,Basai e'n gwneud,He would not do,Fasai e ddim yn gwneud,Would he do?,Fasai e'n gwneud?,Yes,Basai,No,Na fasai,Gwneud
+Gwneud,Amodol,Hi,She would do,Basai hi'n gwneud,She would not do,Fasai hi ddim yn gwneud,Would she do?,Fasai hi'n gwneud?,Yes,Basai,No,Na fasai,Gwneud
+Gwneud,Amodol,Ni,We would do,Basen ni'n gwneud,We would not do,Fasen ni ddim yn gwneud,Would we do?,Fasen ni'n gwneud?,Yes,Basen,No,Na fasen,Gwneud
+Gwneud,Amodol,Nhw,They would do,Basen nhw'n gwneud,They would not do,Fasen nhw ddim yn gwneud,Would they do?,Fasen nhw'n gwneud?,Yes,Basen,No,Na fasen,Gwneud
+Gwneud,Gorchmynnol,Ti,Do (ti),Gwna,Do not,Paid,,,Yes,,No,,Gwneud
+Gwneud,Gorchmynnol,Chi,Do (chi),Gwnewch,Do not,Peidiwch,,,Yes,,No,,Gwneud
+Dod,Presennol,Fi,I am coming,Dw i'n dod,I am not coming,Dw i ddim yn dod,Am I coming?,Ydw i'n dod?,Yes,Ydw,No,Nac ydw,Dod
+Dod,Presennol,Ti,You (ti) are coming,Rwyt ti'n dod,You (ti) are not coming,Dwyt ti ddim yn dod,Are you (ti) coming?,Wyt ti'n dod?,Yes,Wyt,No,Nac wyt,Dod
+Dod,Presennol,Chi,You (chi) are coming,Dych chi'n dod,You (chi) are not coming,Dych chi ddim yn dod,Are you (chi) coming?,Dych chi'n dod?,Yes,Ydych,No,Nac ydych,Dod
+Dod,Presennol,Fe,He is coming,Mae e'n dod,He is not coming,Dyw e ddim yn dod,Is he coming?,Ydy e'n dod?,Yes,Ydy,No,Nac ydy,Dod
+Dod,Presennol,Hi,She is coming,Mae hi'n dod,She is not coming,Dyw hi ddim yn dod,Is she coming?,Ydy hi'n dod?,Yes,Ydy,No,Nac ydy,Dod
+Dod,Presennol,Ni,We are coming,'Dyn ni'n dod,We are not coming,'Dyn ni ddim yn dod,Are we coming?,Ydyn ni'n dod?,Yes,Ydyn,No,Nac ydyn,Dod
+Dod,Presennol,Nhw,They are coming,Maen nhw'n dod,They are not coming,'Dyn nhw ddim yn dod,Are they coming?,Ydyn nhw'n dod?,Yes,Ydyn,No,Nac ydyn,Dod
+Dod,Amherffaith,Fi,I was coming,Ro'n i'n dod,I was not coming,Do'n i ddim yn dod,Was I coming?,O'n i'n dod?,Yes,Do,No,Naddo,Dod
+Dod,Amherffaith,Ti,You (ti) were coming,Ro't ti'n dod,You (ti) were not coming,Do't ti ddim yn dod,Were you (ti) coming?,O't ti'n dod?,Yes,Do,No,Naddo,Dod
+Dod,Amherffaith,Chi,You (chi) were coming,Ro'ch chi'n dod,You (chi) were not coming,Do'ch chi ddim yn dod,Were you (chi) coming?,O'ch chi'n dod?,Yes,Do,No,Naddo,Dod
+Dod,Amherffaith,Fe,He was coming,Roedd e'n dod,He was not coming,Doedd e ddim yn dod,Was he coming?,Oedd e'n dod?,Yes,Do,No,Naddo,Dod
+Dod,Amherffaith,Hi,She was coming,Roedd hi'n dod,She was not coming,Doedd hi ddim yn dod,Was she coming?,Oedd hi'n dod?,Yes,Do,No,Naddo,Dod
+Dod,Amherffaith,Ni,We were coming,Ro'n ni'n dod,We were not coming,Do'n ni ddim yn dod,Were we coming?,O'n ni'n dod?,Yes,Do,No,Naddo,Dod
+Dod,Amherffaith,Nhw,They were coming,Ro'n nhw'n dod,They were not coming,Do'n nhw ddim yn dod,Were they coming?,O'n nhw'n dod?,Yes,Do,No,Naddo,Dod
+Dod,Perffaith,Fi,I have come,Dw i wedi dod,I have not come,Dw i ddim wedi dod,Have I come?,Ydw i wedi dod?,Yes,Ydw,No,Nac ydw,Dod
+Dod,Perffaith,Ti,You (ti) have come,Rwyt ti wedi dod,You (ti) have not come,Dwyt ti ddim wedi dod,Have you (ti) come?,Wyt ti wedi dod?,Yes,Wyt,No,Nac wyt,Dod
+Dod,Perffaith,Chi,You (chi) have come,Dych chi wedi dod,You (chi) have not come,Dych chi ddim wedi dod,Have you (chi) come?,Dych chi wedi dod?,Yes,Ydych,No,Nac ydych,Dod
+Dod,Perffaith,Fe,He has come,Mae e wedi dod,He has not come,Dyw e ddim wedi dod,Has he come?,Ydy e wedi dod?,Yes,Ydy,No,Nac ydy,Dod
+Dod,Perffaith,Hi,She has come,Mae hi wedi dod,She has not come,Dyw hi ddim wedi dod,Has she come?,Ydy hi wedi dod?,Yes,Ydy,No,Nac ydy,Dod
+Dod,Perffaith,Ni,We have come,'Dyn ni wedi dod,We have not come,'Dyn ni ddim wedi dod,Have we come?,Ydyn ni wedi dod?,Yes,Ydyn,No,Nac ydyn,Dod
+Dod,Perffaith,Nhw,They have come,Maen nhw wedi dod,They have not come,'Dyn nhw ddim wedi dod,Have they come?,Ydyn nhw wedi dod?,Yes,Ydyn,No,Nac ydyn,Dod
+Dod,Gorffennol,Fi,I came,Des i,I did not come,Ddes i,Did I come?,Ddes i?,Yes,Des,No,Na ddes,Dod
+Dod,Gorffennol,Ti,You (ti) came,Dest ti,You (ti) did not come,Ddest ti,Did you (ti) not come?,Ddest ti?,Yes,Dest,No,Na ddest,Dod
+Dod,Gorffennol,Chi,You (chi) came,Daethoch chi,You (chi) did not come,Ddaethoch chi,Did you (chi) not come?,Ddaethoch chi?,Yes,Daethoch,No,Na ddaethoch,Dod
+Dod,Gorffennol,Fe,He came,Daeth e,He did not come,Ddaeth e,Did he come?,Ddaeth e?,Yes,Daeth,No,Na ddaeth,Dod
+Dod,Gorffennol,Hi,She came,Daeth hi,She did not come,Ddaeth hi,Did she come?,Ddaeth hi?,Yes,Daeth,No,Na ddaeth,Dod
+Dod,Gorffennol,Ni,We came,Daethon ni,We did not come,Ddaethon ni,Did we come?,Ddaethon ni?,Yes,Daethon,No,Na ddaethon,Dod
+Dod,Gorffennol,Nhw,They came,Daethon nhw,They did not come,Ddaethon nhw,Did they come?,Ddaethon nhw?,Yes,Daethon,No,Na ddaethon,Dod
+Dod,Dyfodol,Fi,I will come,Dof i,I will not come,Ddof i,Will I come?,Ddof i?,Yes,Dof,No,Na ddof,Dod
+Dod,Dyfodol,Ti,You (ti) will come,Doi di,You (ti) will not come,Ddoi di,Will you (ti) come?,Ddoi di?,Yes,Doi,No,Na ddoi,Dod
+Dod,Dyfodol,Chi,You (chi) will come,Dewch chi,You (chi) will not come,Ddewch chi,Will you (chi) come?,Ddewch chi?,Yes,Dewch,No,Na ddewch,Dod
+Dod,Dyfodol,Fe,He will come,Daw e,He will not come,Ddaw e,Will he come?,Ddaw e?,Yes,Daw,No,Na ddaw,Dod
+Dod,Dyfodol,Hi,She will come,Daw hi,She will not come,Ddaw hi,Will she come?,Ddaw hi?,Yes,Daw,No,Na ddaw,Dod
+Dod,Dyfodol,Ni,We will come,Down ni,We will not come,Ddown ni,Will we come?,Ddown ni?,Yes,Down,No,Na ddown,Dod
+Dod,Dyfodol,Nhw,They will come,Dôn nhw,They will not come,Ddôn nhw,Will they come?,Ddôn nhw?,Yes,Dôn,No,Na ddôn,Dod
+Dod,Amodol,Fi,I would come,Baswn i'n dod,I would not come,Faswn i ddim yn dod,Would I come?,Faswn i'n dod?,Yes,Baswn,No,Na faswn,Dod
+Dod,Amodol,Ti,You (ti) would come,Baset ti'n dod,You (ti) would not come,Faset ti ddim yn dod,Would you (ti)? come?,Faset ti'n dod?,Yes,Baset,No,Na faset,Dod
+Dod,Amodol,Chi,You (chi) would come,Basech chi'n dod,You (chi) would not come,Fasech chi ddim yn dod,Would you (chi) come?,Fasech chi'n dod?,Yes,Basech,No,Na fasech,Dod
+Dod,Amodol,Fe,He would come,Basai e'n dod,He would not come,Fasai e ddim yn dod,Would he come?,Fasai e'n dod?,Yes,Basai,No,Na fasai,Dod
+Dod,Amodol,Hi,She would come,Basai hi'n dod,She would not come,Fasai hi ddim yn dod,Would she come?,Fasai hi'n dod?,Yes,Basai,No,Na fasai,Dod
+Dod,Amodol,Ni,We would come,Basen ni'n dod,We would not come,Fasen ni ddim yn dod,Would we come?,Fasen ni'n dod?,Yes,Basen,No,Na fasen,Dod
+Dod,Amodol,Nhw,They would come,Basen nhw'n dod,They would not come,Fasen nhw ddim yn dod,Would they come?,Fasen nhw'n dod?,Yes,Basen,No,Na fasen,Dod
+Dod,Gorchmynnol,Ti,Come (ti),Dere,,,,,Yes,,No,,Dod
+Dod,Gorchmynnol,Chi,Come (chi),Dewch,,,,,Yes,,No,,Dod
+Gallu,Presennol,Fi,I can,Dw i'n gallu,I cannot,Dw i ddim yn gallu,Can I?,Ydw i'n gallu?,Yes,Ydw,No,Nac ydw,Gallu
+Gallu,Presennol,Ti,You (ti) can,Rwyt ti'n gallu,You (ti) cannot,Dwyt ti ddim yn gallu,Can you (ti)?,Wyt ti'n gallu?,Yes,Wyt,No,Nac wyt,Gallu
+Gallu,Presennol,Chi,You (chi) can,Dych chi'n gallu,You (chi) cannot,Dych chi ddim yn gallu,Can you (chi)?,Dych chi'n gallu?,Yes,Ydych,No,Nac ydych,Gallu
+Gallu,Presennol,Fe,He can,Mae e'n gallu,He cannot,Dyw e ddim yn gallu,Can he?,Ydy e'n gallu?,Yes,Ydy,No,Nac ydy,Gallu
+Gallu,Presennol,Hi,She can,Mae hi'n gallu,She cannot,Dyw hi ddim yn gallu,Can she?,Ydy hi'n gallu?,Yes,Ydy,No,Nac ydy,Gallu
+Gallu,Presennol,Ni,We can,'Dyn ni'n gallu,We cannot,'Dyn ni ddim yn gallu,Can we?,Ydyn ni'n gallu?,Yes,Ydyn,No,Nac ydyn,Gallu
+Gallu,Presennol,Nhw,They can,Maen nhw'n gallu,They cannot,'Dyn nhw ddim yn gallu,Can they?,Ydyn nhw'n gallu?,Yes,Ydyn,No,Nac ydyn,Gallu
+Gallu,Amherffaith,Fi,I was able to,Ro'n i'n gallu,I was not able to,Do'n i ddim yn gallu,Was I able to?,O'n i'n gallu?,Yes,Do,No,Naddo,Gallu
+Gallu,Amherffaith,Ti,You (ti) were able to,Ro't ti'n gallu,You (ti) were not able to,Do't ti ddim yn gallu,Were you (ti) able to?,O't ti'n gallu?,Yes,Do,No,Naddo,Gallu
+Gallu,Amherffaith,Chi,You (chi) were able to,Ro'ch chi'n gallu,You (chi) were not able to,Do'ch chi ddim yn gallu,Were you (chi) able to?,O'ch chi'n gallu?,Yes,Do,No,Naddo,Gallu
+Gallu,Amherffaith,Fe,He was able to,Roedd e'n gallu,He was not able to,Doedd e ddim yn gallu,Was he able to?,Oedd e'n gallu?,Yes,Do,No,Naddo,Gallu
+Gallu,Amherffaith,Hi,She was able to,Roedd hi'n gallu,She was not able to,Doedd hi ddim yn gallu,Was she able to?,Oedd hi'n gallu?,Yes,Do,No,Naddo,Gallu
+Gallu,Amherffaith,Ni,We were able to,Ro'n ni'n gallu,We were not able to,Do'n ni ddim yn gallu,Were we able to?,O'n ni'n gallu?,Yes,Do,No,Naddo,Gallu
+Gallu,Amherffaith,Nhw,They were able to,Ro'n nhw'n gallu,They were not able to,Do'n nhw ddim yn gallu,Were they able to?,O'n nhw'n gallu?,Yes,Do,No,Naddo,Gallu
+Gallu,Perffaith,Fi,I have been able to,Dw i wedi gallu,I have not been able to,Dw i ddim wedi gallu,Have I been able to?,Ydw i wedi gallu?,Yes,Ydw,No,Nac ydw,Gallu
+Gallu,Perffaith,Ti,You (ti) have been able to,Rwyt ti wedi gallu,You (ti) have not been able to,Dwyt ti ddim wedi gallu,Have you (ti) been able to?,Wyt ti wedi gallu?,Yes,Wyt,No,Nac wyt,Gallu
+Gallu,Perffaith,Chi,You (chi) have been able to,Dych chi wedi gallu,You (chi) have not been able to,Dych chi ddim wedi gallu,Have you (chi) been able to?,Dych chi wedi gallu?,Yes,Ydych,No,Nac ydych,Gallu
+Gallu,Perffaith,Fe,He has been able to,Mae e wedi gallu,He has not been able to,Dyw e ddim wedi gallu,Has he been able to?,Ydy e wedi gallu?,Yes,Ydy,No,Nac ydy,Gallu
+Gallu,Perffaith,Hi,She has been able to,Mae hi wedi gallu,She has not been able to,Dyw hi ddim wedi gallu,Has she been able to?,Ydy hi wedi gallu?,Yes,Ydy,No,Nac ydy,Gallu
+Gallu,Perffaith,Ni,We have been able to,'Dyn ni wedi gallu,We have not been able to,'Dyn ni ddim wedi gallu,Have we been able to?,Ydyn ni wedi gallu?,Yes,Ydyn,No,Nac ydyn,Gallu
+Gallu,Perffaith,Nhw,They have been able to,Maen nhw wedi gallu,They have not been able to,'Dyn nhw ddim wedi gallu,Have they been able to?,Ydyn nhw wedi gallu?,Yes,Ydyn,No,Nac ydyn,Gallu
+Gallu,Gorffennol,Fi,I could,Gallais i,I could not,Allais i ddim,Could I?,Allais i?,Yes,Gallais,No,Nac allais,Gallu
+Gallu,Gorffennol,Ti,You (ti) could,Gallaist ti,You (ti) could not,Allaist ti ddim,Could you (ti)?,Allaist ti?,Yes,Gallaist,No,Nac allaist,Gallu
+Gallu,Gorffennol,Chi,You (chi) could,Galloch chi,You (chi) could not,Alloch chi ddim,Could you (chi)?,Alloch chi?,Yes,Galloch,No,Nac alloch,Gallu
+Gallu,Gorffennol,Fe,He could,Gallodd e,He could not,Allodd e ddim,Could he?,Allodd e?,Yes,Gallodd,No,Nac allodd,Gallu
+Gallu,Gorffennol,Hi,She could,Gallodd hi,She could not,Allodd hi ddim,Could she?,Allodd hi?,Yes,Gallodd,No,Nac allodd,Gallu
+Gallu,Gorffennol,Ni,We could,Gallon ni,We could not,Allon ni ddim,Could we?,Allon ni?,Yes,Gallon,No,Nac allon,Gallu
+Gallu,Gorffennol,Nhw,They could,Gallon nhw,They could not,Allon nhw ddim,Could they?,Allon nhw?,Yes,Gallon,No,Nac allon,Gallu
+Gallu,Dyfodol,Fi,I will be able to,Bydda i'n gallu,I will not be able to,Fydda i ddim yn gallu,Will I be able to?,Fydda i'n gallu?,Yes,Bydda,No,Na fydda,Gallu
+Gallu,Dyfodol,Ti,You (ti) will be able to,Byddi di'n gallu,You (ti) will not be able to,Fyddi di ddim yn gallu,Will you (ti) be able to?,Fyddi di'n gallu?,Yes,Byddi,No,Na fyddi,Gallu
+Gallu,Dyfodol,Chi,You (chi) will be able to,Byddwch chi'n gallu,You (chi) will not be able to,Fyddwch chi ddim yn gallu,Will you (chi) be able to?,Fyddwch chi'n gallu?,Yes,Byddwch,No,Na fyddwch,Gallu
+Gallu,Dyfodol,Fe,He will be able to,Bydd e'n gallu,He will not be able to,Fydd e ddim yn gallu,Will he be able to?,Fydd e'n gallu?,Yes,Bydd,No,Na fydd,Gallu
+Gallu,Dyfodol,Hi,She will be able to,Bydd hi'n gallu,She will not be able to,Fydd hi ddim yn gallu,Will she be able to?,Fydd hi'n gallu?,Yes,Bydd,No,Na fydd,Gallu
+Gallu,Dyfodol,Ni,We will be able to,Byddwn ni'n gallu,We will not be able to,Fyddwn ni ddim yn gallu,Will we be able to?,Fyddwn ni'n gallu?,Yes,Byddwn,No,Na fyddwn,Gallu
+Gallu,Dyfodol,Nhw,They will be able to,Byddan nhw'n gallu,They will not be able to,Fyddan nhw ddim yn gallu,Will they be able to?,Fyddan nhw'n gallu?,Yes,Byddan,No,Na fyddan,Gallu
+Gallu,Amodol,Fi,I would be able to,Baswn i'n gallu,I would not be able to,Faswn i ddim yn gallu,Would I be able to?,Faswn i'n gallu?,Yes,Baswn,No,Na faswn,Gallu
+Gallu,Amodol,Ti,You (ti) would be able to,Baset ti'n gallu,You (ti) would not be able to,Faset ti ddim yn gallu,Would you (ti)? be able to?,Faset ti'n gallu?,Yes,Baset,No,Na faset,Gallu
+Gallu,Amodol,Chi,You (chi) would be able to,Basech chi'n gallu,You (chi) would not be able to,Fasech chi ddim yn gallu,Would you (chi) be able to?,Fasech chi'n gallu?,Yes,Basech,No,Na fasech,Gallu
+Gallu,Amodol,Fe,He would be able to,Basai e'n gallu,He would not be able to,Fasai e ddim yn gallu,Would he be able to?,Fasai e'n gallu?,Yes,Basai,No,Na fasai,Gallu
+Gallu,Amodol,Hi,She would be able to,Basai hi'n gallu,She would not be able to,Fasai hi ddim yn gallu,Would she be able to?,Fasai hi'n gallu?,Yes,Basai,No,Na fasai,Gallu
+Gallu,Amodol,Ni,We would be able to,Basen ni'n gallu,We would not be able to,Fasen ni ddim yn gallu,Would we be able to?,Fasen ni'n gallu?,Yes,Basen,No,Na fasen,Gallu
+Gallu,Amodol,Nhw,They would be able to,Basen nhw'n gallu,They would not be able to,Fasen nhw ddim yn gallu,Would they be able to?,Fasen nhw'n gallu?,Yes,Basen,No,Na fasen,Gallu
+Gallu,Gorchmynnol,Ti,Be able to (ti),Galla,,,,,Yes,,No,,Gallu
+Gallu,Gorchmynnol,Chi,Be able to (chi),Gallwch,,,,,Yes,,No,,Gallu
+Rhoi,Presennol,Fi,I am giving,Dw i'n rhoi,I am not giving,Dw i ddim yn rhoi,Am I giving?,Ydw i'n rhoi?,Yes,Ydw,No,Nac ydw,Rhoi
+Rhoi,Presennol,Ti,You (ti) are giving,Rwyt ti'n rhoi,You (ti) are not giving,Dwyt ti ddim yn rhoi,Are you (ti) giving?,Wyt ti'n rhoi?,Yes,Wyt,No,Nac wyt,Rhoi
+Rhoi,Presennol,Chi,You (chi) are giving,Dych chi'n rhoi,You (chi) are not giving,Dych chi ddim yn rhoi,Are you (chi) giving?,Dych chi'n rhoi?,Yes,Ydych,No,Nac ydych,Rhoi
+Rhoi,Presennol,Fe,He is giving,Mae e'n rhoi,He is not giving,Dyw e ddim yn rhoi,Is he giving?,Ydy e'n rhoi?,Yes,Ydy,No,Nac ydy,Rhoi
+Rhoi,Presennol,Hi,She is giving,Mae hi'n rhoi,She is not giving,Dyw hi ddim yn rhoi,Is she giving?,Ydy hi'n rhoi?,Yes,Ydy,No,Nac ydy,Rhoi
+Rhoi,Presennol,Ni,We are giving,'Dyn ni'n rhoi,We are not giving,'Dyn ni ddim yn rhoi,Are we giving?,Ydyn ni'n rhoi?,Yes,Ydyn,No,Nac ydyn,Rhoi
+Rhoi,Presennol,Nhw,They are giving,Maen nhw'n rhoi,They are not giving,'Dyn nhw ddim yn rhoi,Are they giving?,Ydyn nhw'n rhoi?,Yes,Ydyn,No,Nac ydyn,Rhoi
+Rhoi,Amherffaith,Fi,I was giving,Ro'n i'n rhoi,I was not giving,Do'n i ddim yn rhoi,Was I giving?,O'n i'n rhoi?,Yes,Do,No,Naddo,Rhoi
+Rhoi,Amherffaith,Ti,You (ti) were giving,Ro't ti'n rhoi,You (ti) were not giving,Do't ti ddim yn rhoi,Were you (ti) giving?,O't ti'n rhoi?,Yes,Do,No,Naddo,Rhoi
+Rhoi,Amherffaith,Chi,You (chi) were giving,Ro'ch chi'n rhoi,You (chi) were not giving,Do'ch chi ddim yn rhoi,Were you (chi) giving?,O'ch chi'n rhoi?,Yes,Do,No,Naddo,Rhoi
+Rhoi,Amherffaith,Fe,He was giving,Roedd e'n rhoi,He was not giving,Doedd e ddim yn rhoi,Was he giving?,Oedd e'n rhoi?,Yes,Do,No,Naddo,Rhoi
+Rhoi,Amherffaith,Hi,She was giving,Roedd hi'n rhoi,She was not giving,Doedd hi ddim yn rhoi,Was she giving?,Oedd hi'n rhoi?,Yes,Do,No,Naddo,Rhoi
+Rhoi,Amherffaith,Ni,We were giving,Ro'n ni'n rhoi,We were not giving,Do'n ni ddim yn rhoi,Were we giving?,O'n ni'n rhoi?,Yes,Do,No,Naddo,Rhoi
+Rhoi,Amherffaith,Nhw,They were giving,Ro'n nhw'n rhoi,They were not giving,Do'n nhw ddim yn rhoi,Were they giving?,O'n nhw'n rhoi?,Yes,Do,No,Naddo,Rhoi
+Rhoi,Perffaith,Fi,I have given,Dw i wedi rhoi,I not have given,Dw i ddim wedi rhoi,Have I given?,Ydw i wedi rhoi?,Yes,Ydw,No,Nac ydw,Rhoi
+Rhoi,Perffaith,Ti,You (ti) have given,Rwyt ti wedi rhoi,You (ti) not have given,Dwyt ti ddim wedi rhoi,Have you (ti) given?,Wyt ti wedi rhoi?,Yes,Wyt,No,Nac wyt,Rhoi
+Rhoi,Perffaith,Chi,You (chi) have given,Dych chi wedi rhoi,You (chi) not have given,Dych chi ddim wedi rhoi,Have you (chi) given?,Dych chi wedi rhoi?,Yes,Ydych,No,Nac ydych,Rhoi
+Rhoi,Perffaith,Fe,He has given,Mae e wedi rhoi,He has not given,Dyw e ddim wedi rhoi,Has he given?,Ydy e wedi rhoi?,Yes,Ydy,No,Nac ydy,Rhoi
+Rhoi,Perffaith,Hi,She has given,Mae hi wedi rhoi,She has not given,Dyw hi ddim wedi rhoi,Has she given?,Ydy hi wedi rhoi?,Yes,Ydy,No,Nac ydy,Rhoi
+Rhoi,Perffaith,Ni,We have given,'Dyn ni wedi rhoi,We not have given,'Dyn ni ddim wedi rhoi,Have we given?,Ydyn ni wedi rhoi?,Yes,Ydyn,No,Nac ydyn,Rhoi
+Rhoi,Perffaith,Nhw,They have given,Maen nhw wedi rhoi,They not have given,'Dyn nhw ddim wedi rhoi,Have they given?,Ydyn nhw wedi rhoi?,Yes,Ydyn,No,Nac ydyn,Rhoi
+Rhoi,Gorffennol,Fi,I gave,Gwnes i rhoi,I did not give,Wnes i ddim rhoi,Did I give?,Wnes i rhoi?,Yes,Gwnes,No,Na wnes,Rhoi
+Rhoi,Gorffennol,Ti,You (ti) gave,Gwnest ti rhoi,You (ti) did not give,Wnest ti ddim rhoi,Did you (ti) not give?,Wnest ti rhoi?,Yes,Gwnest,No,Na wnest,Rhoi
+Rhoi,Gorffennol,Chi,You (chi) gave,Gwnaethoch chi rhoi,You (chi) did not give,Wnaethoch chi ddim rhoi,Did you (chi) not give?,Wnaethoch chi rhoi?,Yes,Gwnaethoch,No,Na wnaethoch,Rhoi
+Rhoi,Gorffennol,Fe,He gave,Gwnaeth e rhoi,He did not give,Wnaeth e ddim rhoi,Did he give?,Wnaeth e rhoi?,Yes,Gwnaeth,No,Na wnaeth,Rhoi
+Rhoi,Gorffennol,Hi,She gave,Gwnaeth hi rhoi,She did not give,Wnaeth hi ddim rhoi,Did she give?,Wnaeth hi rhoi?,Yes,Gwnaeth,No,Na wnaeth,Rhoi
+Rhoi,Gorffennol,Ni,We gave,Gwnaethon ni rhoi,We did not give,Wnaethon ni ddim rhoi,Did we give?,Wnaethon ni rhoi?,Yes,Gwnaethon,No,Na wnaethon,Rhoi
+Rhoi,Gorffennol,Nhw,They gave,Gwnaethon nhw rhoi,They did not give,Wnaethon nhw ddim rhoi,Did they give?,Wnaethon nhw rhoi?,Yes,Gwnaethon,No,Na wnaethon,Rhoi
+Rhoi,Dyfodol,Fi,I will give,Bydda i'n rhoi,I will not give,Fydda i ddim yn rhoi,Will I give?,Fydda i'n rhoi?,Yes,Bydda,No,Na fydda,Rhoi
+Rhoi,Dyfodol,Ti,You (ti) will give,Byddi di'n rhoi,You (ti) will not give,Fyddi di ddim yn rhoi,Will you (ti) give?,Fyddi di'n rhoi?,Yes,Byddi,No,Na fyddi,Rhoi
+Rhoi,Dyfodol,Chi,You (chi) will give,Byddwch chi'n rhoi,You (chi) will not give,Fyddwch chi ddim yn rhoi,Will you (chi) give?,Fyddwch chi'n rhoi?,Yes,Byddwch,No,Na fyddwch,Rhoi
+Rhoi,Dyfodol,Fe,He will give,Bydd e'n rhoi,He will not give,Fydd e ddim yn rhoi,Will he give?,Fydd e'n rhoi?,Yes,Bydd,No,Na fydd,Rhoi
+Rhoi,Dyfodol,Hi,She will give,Bydd hi'n rhoi,She will not give,Fydd hi ddim yn rhoi,Will she give?,Fydd hi'n rhoi?,Yes,Bydd,No,Na fydd,Rhoi
+Rhoi,Dyfodol,Ni,We will give,Byddwn ni'n rhoi,We will not give,Fyddwn ni ddim yn rhoi,Will we give?,Fyddwn ni'n rhoi?,Yes,Byddwn,No,Na fyddwn,Rhoi
+Rhoi,Dyfodol,Nhw,They will give,Byddan nhw'n rhoi,They will not give,Fyddan nhw ddim yn rhoi,Will they give?,Fyddan nhw'n rhoi?,Yes,Byddan,No,Na fyddan,Rhoi
+Rhoi,Amodol,Fi,I would give,Baswn i'n rhoi,I would not give,Faswn i ddim yn rhoi,Would I give?,Faswn i'n rhoi?,Yes,Baswn,No,Na faswn,Rhoi
+Rhoi,Amodol,Ti,You (ti) would give,Baset ti'n rhoi,You (ti) would not give,Faset ti ddim yn rhoi,Would you (ti)? give?,Faset ti'n rhoi?,Yes,Baset,No,Na faset,Rhoi
+Rhoi,Amodol,Chi,You (chi) would give,Basech chi'n rhoi,You (chi) would not give,Fasech chi ddim yn rhoi,Would you (chi) give?,Fasech chi'n rhoi?,Yes,Basech,No,Na fasech,Rhoi
+Rhoi,Amodol,Fe,He would give,Basai e'n rhoi,He would not give,Fasai e ddim yn rhoi,Would he give?,Fasai e'n rhoi?,Yes,Basai,No,Na fasai,Rhoi
+Rhoi,Amodol,Hi,She would give,Basai hi'n rhoi,She would not give,Fasai hi ddim yn rhoi,Would she give?,Fasai hi'n rhoi?,Yes,Basai,No,Na fasai,Rhoi
+Rhoi,Amodol,Ni,We would give,Basen ni'n rhoi,We would not give,Fasen ni ddim yn rhoi,Would we give?,Fasen ni'n rhoi?,Yes,Basen,No,Na fasen,Rhoi
+Rhoi,Amodol,Nhw,They would give,Basen nhw'n rhoi,They would not give,Fasen nhw ddim yn rhoi,Would they give?,Fasen nhw'n rhoi?,Yes,Basen,No,Na fasen,Rhoi
+Rhoi,Gorchmynnol,Ti,Give (ti),Rho,,,,,Yes,,No,,Rhoi
+Rhoi,Gorchmynnol,Chi,Give (chi),Rhowch,,,,,Yes,,No,,Rhoi
+Hoffi,Presennol,Fi,I like,Dw i'n hoffi,I do not like,Dw i ddim yn hoffi,Do I like?,Ydw i'n hoffi?,Yes,Ydw,No,Nac ydw,Hoffi
+Hoffi,Presennol,Ti,You (ti) like,Rwyt ti'n hoffi,You (ti) do not like,Dwyt ti ddim yn hoffi,Do you (ti) like?,Wyt ti'n hoffi?,Yes,Wyt,No,Nac wyt,Hoffi
+Hoffi,Presennol,Chi,You (chi) like,Dych chi'n hoffi,You (chi) do not like,Dych chi ddim yn hoffi,Do you (chi) like?,Dych chi'n hoffi?,Yes,Ydych,No,Nac ydych,Hoffi
+Hoffi,Presennol,Fe,He like,Mae e'n hoffi,He does not like,Dyw e ddim yn hoffi,Does he like?,Ydy e'n hoffi?,Yes,Ydy,No,Nac ydy,Hoffi
+Hoffi,Presennol,Hi,She like,Mae hi'n hoffi,She does not like,Dyw hi ddim yn hoffi,Does she like?,Ydy hi'n hoffi?,Yes,Ydy,No,Nac ydy,Hoffi
+Hoffi,Presennol,Ni,We like,'Dyn ni'n hoffi,We do not like,'Dyn ni ddim yn hoffi,Do we like?,Ydyn ni'n hoffi?,Yes,Ydyn,No,Nac ydyn,Hoffi
+Hoffi,Presennol,Nhw,They like,Maen nhw'n hoffi,They do not like,'Dyn nhw ddim yn hoffi,Do they like?,Ydyn nhw'n hoffi?,Yes,Ydyn,No,Nac ydyn,Hoffi
+Hoffi,Amherffaith,Fi,I was liking,Ro'n i'n hoffi,I was not liking,Do'n i ddim yn hoffi,Was I liking?,O'n i'n hoffi?,Yes,Do,No,Naddo,Hoffi
+Hoffi,Amherffaith,Ti,You (ti) were liking,Ro't ti'n hoffi,You (ti) were not liking,Do't ti ddim yn hoffi,Were you (ti) liking?,O't ti'n hoffi?,Yes,Do,No,Naddo,Hoffi
+Hoffi,Amherffaith,Chi,You (chi) were liking,Ro'ch chi'n hoffi,You (chi) were not liking,Do'ch chi ddim yn hoffi,Were you (chi) liking?,O'ch chi'n hoffi?,Yes,Do,No,Naddo,Hoffi
+Hoffi,Amherffaith,Fe,He was liking,Roedd e'n hoffi,He was not liking,Doedd e ddim yn hoffi,Was he liking?,Oedd e'n hoffi?,Yes,Do,No,Naddo,Hoffi
+Hoffi,Amherffaith,Hi,She was liking,Roedd hi'n hoffi,She was not liking,Doedd hi ddim yn hoffi,Was she liking?,Oedd hi'n hoffi?,Yes,Do,No,Naddo,Hoffi
+Hoffi,Amherffaith,Ni,We were liking,Ro'n ni'n hoffi,We were not liking,Do'n ni ddim yn hoffi,Were we liking?,O'n ni'n hoffi?,Yes,Do,No,Naddo,Hoffi
+Hoffi,Amherffaith,Nhw,They were liking,Ro'n nhw'n hoffi,They were not liking,Do'n nhw ddim yn hoffi,Were they liking?,O'n nhw'n hoffi?,Yes,Do,No,Naddo,Hoffi
+Hoffi,Perffaith,Fi,I have liked,Dw i wedi hoffi,I have not liked,Dw i ddim wedi hoffi,Have I liked?,Ydw i wedi hoffi?,Yes,Ydw,No,Nac ydw,Hoffi
+Hoffi,Perffaith,Ti,You (ti) have liked,Rwyt ti wedi hoffi,You (ti) have not liked,Dwyt ti ddim wedi hoffi,Have you (ti) liked?,Wyt ti wedi hoffi?,Yes,Wyt,No,Nac wyt,Hoffi
+Hoffi,Perffaith,Chi,You (chi) have liked,Dych chi wedi hoffi,You (chi) have not liked,Dych chi ddim wedi hoffi,Have you (chi) liked?,Dych chi wedi hoffi?,Yes,Ydych,No,Nac ydych,Hoffi
+Hoffi,Perffaith,Fe,He has liked,Mae e wedi hoffi,He has not liked,Dyw e ddim wedi hoffi,Has he liked?,Ydy e wedi hoffi?,Yes,Ydy,No,Nac ydy,Hoffi
+Hoffi,Perffaith,Hi,She has liked,Mae hi wedi hoffi,She has not liked,Dyw hi ddim wedi hoffi,Has she liked?,Ydy hi wedi hoffi?,Yes,Ydy,No,Nac ydy,Hoffi
+Hoffi,Perffaith,Ni,We have liked,'Dyn ni wedi hoffi,We have not liked,'Dyn ni ddim wedi hoffi,Have we liked?,Ydyn ni wedi hoffi?,Yes,Ydyn,No,Nac ydyn,Hoffi
+Hoffi,Perffaith,Nhw,They have liked,Maen nhw wedi hoffi,They have not liked,'Dyn nhw ddim wedi hoffi,Have they liked?,Ydyn nhw wedi hoffi?,Yes,Ydyn,No,Nac ydyn,Hoffi
+Hoffi,Gorffennol,Fi,I liked,Hoffais i,I did not like,Hoffais i ddim,Did I like?,Hoffais i?,Yes,Hoffais,No,Na hoffais,Hoffi
+Hoffi,Gorffennol,Ti,You (ti) liked,Hoffaist ti,You (ti) did not like,Hoffaist ti ddim,Did you (ti) not like?,Hoffaist ti?,Yes,Hoffaist,No,Na hoffaist,Hoffi
+Hoffi,Gorffennol,Chi,You (chi) liked,Hoffoch chi,You (chi) did not like,Hoffoch chi ddim,Did you (chi) not like?,Hoffoch chi?,Yes,Hoffoch,No,Na hoffoch,Hoffi
+Hoffi,Gorffennol,Fe,He liked,Hoffodd e,He did not like,Hoffodd e ddim,Did he like?,Hoffodd e?,Yes,Hoffodd,No,Na hoffodd,Hoffi
+Hoffi,Gorffennol,Hi,She liked,Hoffodd hi,She did not like,Hoffodd hi ddim,Did she like?,Hoffodd hi?,Yes,Hoffodd,No,Na hoffodd,Hoffi
+Hoffi,Gorffennol,Ni,We liked,Hoffon ni,We did not like,Hoffon ni ddim,Did we like?,Hoffon ni?,Yes,Hoffon,No,Na hoffon,Hoffi
+Hoffi,Gorffennol,Nhw,They liked,Hoffon nhw,They did not like,Hoffon nhw ddim,Did they like?,Hoffon nhw?,Yes,Hoffon,No,Na hoffon,Hoffi
+Hoffi,Dyfodol,Fi,I will like,Bydda i'n hoffi,I will not like,Fydda i ddim yn hoffi,Will I like?,Fydda i'n hoffi?,Yes,Bydda,No,Na fydda,Hoffi
+Hoffi,Dyfodol,Ti,You (ti) will like,Byddi di'n hoffi,You (ti) will not like,Fyddi di ddim yn hoffi,Will you (ti) like?,Fyddi di'n hoffi?,Yes,Byddi,No,Na fyddi,Hoffi
+Hoffi,Dyfodol,Chi,You (chi) will like,Byddwch chi'n hoffi,You (chi) will not like,Fyddwch chi ddim yn hoffi,Will you (chi) like?,Fyddwch chi'n hoffi?,Yes,Byddwch,No,Na fyddwch,Hoffi
+Hoffi,Dyfodol,Fe,He will like,Bydd e'n hoffi,He will not like,Fydd e ddim yn hoffi,Will he like?,Fydd e'n hoffi?,Yes,Bydd,No,Na fydd,Hoffi
+Hoffi,Dyfodol,Hi,She will like,Bydd hi'n hoffi,She will not like,Fydd hi ddim yn hoffi,Will she like?,Fydd hi'n hoffi?,Yes,Bydd,No,Na fydd,Hoffi
+Hoffi,Dyfodol,Ni,We will like,Byddwn ni'n hoffi,We will not like,Fyddwn ni ddim yn hoffi,Will we like?,Fyddwn ni'n hoffi?,Yes,Byddwn,No,Na fyddwn,Hoffi
+Hoffi,Dyfodol,Nhw,They will like,Byddan nhw'n hoffi,They will not like,Fyddan nhw ddim yn hoffi,Will they like?,Fyddan nhw'n hoffi?,Yes,Byddan,No,Na fyddan,Hoffi
+Hoffi,Amodol,Fi,I would like,Hoffwn i,I would not like,Hoffwn i ddim,Would I like?,Hoffwn i?,Yes,Hoffwn,No,Na hoffwn,Hoffi
+Hoffi,Amodol,Ti,You (ti) would like,Hoffet ti,You (ti) would not like,Hoffet ti ddim,Would you (ti)? like?,Hoffet ti?,Yes,Hoffet,No,Na hoffet,Hoffi
+Hoffi,Amodol,Chi,You (chi) would like,Hoffech chi,You (chi) would not like,Hoffech chi ddim,Would you (chi) like?,Hoffech chi?,Yes,Hoffech,No,Na hoffech,Hoffi
+Hoffi,Amodol,Fe,He would like,Hoffai e,He would not like,Hoffai e ddim,Would he like?,Hoffai e?,Yes,Hoffai,No,Na hoffai,Hoffi
+Hoffi,Amodol,Hi,She would like,Hoffai hi,She would not like,Hoffai hi ddim,Would she like?,Hoffai hi?,Yes,Hoffai,No,Na hoffai,Hoffi
+Hoffi,Amodol,Ni,We would like,Hoffen ni,We would not like,Hoffen ni ddim,Would we like?,Hoffen ni?,Yes,Hoffen,No,Na hoffen,Hoffi
+Hoffi,Amodol,Nhw,They would like,Hoffen nhw,They would not like,Hoffen nhw ddim,Would they like?,Hoffen nhw?,Yes,Hoffen,No,Na hoffen,Hoffi
