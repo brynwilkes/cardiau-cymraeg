@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cardiau Cymraeg</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#3a7d44">
 </head>
 <body>
   <h1><img src="logo.png" width="48" height="48"> Cardiau Cymraeg</h1>
@@ -24,5 +26,10 @@
     </a>
   </nav>
   <p>Bryn Wilkes 2026<br>Merry Christmas 😘</p>
+  <script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js");
+  }
+</script>
 </body>
 </html>
